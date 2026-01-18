@@ -1,0 +1,7 @@
+# === CLIMBING SPEED ===
+climb-speed: 0.2
+descend-speed: 0.15
+horizontal-speed: 0.1
+
+# === PERMISSIONS ===
+require-permission: false

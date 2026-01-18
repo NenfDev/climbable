@@ -1,0 +1,8 @@
+# === REGISTRY ===
+climbable-blocks:
+  CHAIN:
+    style: CIRCULAR
+  END_ROD:
+    style: CIRCULAR
+  LIGHTNING_ROD:
+    style: CIRCULAR

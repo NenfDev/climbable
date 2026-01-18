@@ -1,0 +1,17 @@
+name: Climbable
+version: ${project.version}
+main: dev.lsdmc.climbable.ClimbableBlocks
+api-version: '1.21'
+description: Configurable climbing
+author: Nenf
+
+permissions:
+  climbable.climb:
+    default: true
+  climbable.admin:
+    default: op
+
+commands:
+  climb:
+    permission: climbable.admin
+    aliases: [cb]
